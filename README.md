@@ -4,13 +4,18 @@ Windows 桌面工具，连接已经打开的 Photoshop，批量替换 PSD、PSB�
 
 ## 下载与启动
 
-- 当前版本：**V2.1.4**。
-- [下载 V2.1.4 单文件 EXE](https://github.com/wengdajie/PS-auto-suite-tool/releases/download/v2.1.4/PS-Auto-Suite-Rust-v2.1.4.exe) · [查看最新版本](https://github.com/wengdajie/PS-auto-suite-tool/releases/latest)。
+- 当前版本：**V2.4.2**。
+- [下载 V2.4.2 单文件 EXE](https://github.com/wengdajie/PS-auto-suite-tool/releases/download/v2.4.2/PS-Auto-Suite-Rust-v2.4.2.exe) · [查看最新版本](https://github.com/wengdajie/PS-auto-suite-tool/releases/latest)。
 - Windows 10/11，64 位；需安装可运行 ExtendScript/JSX 的 Photoshop。已在 Photoshop CC 2018 实测。
 - 下载一个 EXE 即可双击使用，无需另外安装 Python、Rust 或手动解压运行库。首次启动会在当前用户的本地应用数据目录准备内置文件。
 - 先打开 Photoshop，再打开工具。两者使用相同权限级别。
 
-本仓库发布软件说明与可执行程序；本次不上传应用源码。
+本仓库发布软件说明与可执行程序。
+
+## V2.4.2 SKU 字母套图修复
+
+- 修复 Photoshop CC 2018 中内嵌 PNG 的 SKU 智能对象回写问题。导出会使用新素材，并保留原模板的图层变换。
+- 读取到完整的 A–Z 图层时，按字母顺序生成 01–26 的默认图号。使用旧图号的任务可重新读取图层并更新队列。
 
 ## V2.1.4 多模板智能对象识别
 
