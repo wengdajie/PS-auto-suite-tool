@@ -4,13 +4,18 @@ Windows 桌面工具，连接已经打开的 Photoshop，批量替换 PSD、PSB�
 
 ## 下载与启动
 
-- 当前版本：**V2.5.0**。
-- [下载 V2.5.0 单文件 EXE](https://github.com/wengdajie/PS-auto-suite-tool/releases/download/v2.5.0/PS-Auto-Suite-Rust-v2.5.0.exe) · [查看最新版本](https://github.com/wengdajie/PS-auto-suite-tool/releases/latest)。
+- 当前版本：**V2.5.1**。
+- [下载 V2.5.1 单文件 EXE](https://github.com/wengdajie/PS-auto-suite-tool/releases/download/v2.5.1/PS-Auto-Suite-Rust-v2.5.1.exe) · [查看最新版本](https://github.com/wengdajie/PS-auto-suite-tool/releases/latest)。
 - Windows 10/11，64 位；需安装可运行 ExtendScript/JSX 的 Photoshop。已在 Photoshop CC 2018 实测。
 - 下载一个 EXE 即可双击使用，无需另外安装 Python、Rust 或手动解压运行库。首次启动会在当前用户的本地应用数据目录准备内置文件。
 - 先打开 Photoshop，再打开工具。两者使用相同权限级别。
 
 本仓库发布软件说明与可执行程序。
+
+## V2.5.1 定制套图布局与亚马逊预览图
+
+- 修复大尺寸素材遮挡定制图层控件的问题。亚马逊订单默认显示启用图层，可以切换查看全部图层。
+- 从亚马逊订单 JSON 的 `snapshot.imageName` 查找预览图，并将预览图作为顶部隐藏的嵌入智能对象保存到 PSD 或 TIF。
 
 ## V2.5.0 定制套图
 
