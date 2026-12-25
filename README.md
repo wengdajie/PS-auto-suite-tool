@@ -4,13 +4,20 @@ Windows 桌面工具，连接已经打开的 Photoshop，批量替换 PSD、PSB�
 
 ## 下载与启动
 
-- 当前版本：**V2.5.4**。
-- [下载 V2.5.4 单文件 EXE](https://github.com/wengdajie/PS-auto-suite-tool/releases/download/v2.5.4/PS-Auto-Suite-Rust-v2.5.4.exe) · [查看最新版本](https://github.com/wengdajie/PS-auto-suite-tool/releases/latest)。
+- 当前版本：**V2.5.6**。
+- [下载 V2.5.6 单文件 EXE](https://github.com/wengdajie/PS-auto-suite-tool/releases/download/v2.5.6/PS-Auto-Suite-Rust-v2.5.6.exe) · [查看最新版本](https://github.com/wengdajie/PS-auto-suite-tool/releases/latest)。
 - Windows 10/11，64 位；需安装可运行 ExtendScript/JSX 的 Photoshop。已在 Photoshop CC 2018 实测。
 - 下载一个 EXE 即可双击使用，无需另外安装 Python、Rust 或手动解压运行库。首次启动会在当前用户的本地应用数据目录准备内置文件。
 - 先打开 Photoshop，再打开工具。两者使用相同权限级别。
 
 本仓库发布软件说明与可执行程序。
+
+## V2.5.6 套图性能优化
+
+- 「切片命名 → PSD 模板内置」改为 Photoshop 原生「存储为 Web 所用格式 → 全部用户切片」一次导出，再按 PSD 切片名重命名，消除逐片复制整张文档的开销。大模板导出从每批数十秒回落到数秒，输出命名与目录结构不变。
+- 图层识别与链接转内嵌合并为一次图层树遍历，避免对同一文档重复扫描。
+- 智能对象替换的回退路径去掉重复保存，减少二次写盘与父文档重渲染。
+- 原生切片导出直接复用工作文档，仅合并图或整图导出才复制文档。
 
 ## V2.5.4 切片命名、映射方案与模板队列
 
